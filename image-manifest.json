@@ -1,0 +1,236 @@
+[
+  {
+    "id": "hero-bg",
+    "prompt": "Cinematic wide-angle shot of a modern, high-tech industrial control room overlooking a massive clean engineering facility. Low-light environment with glowing blue and teal screens, casting a precise, analytical atmosphere. Shallow depth of field, premium corporate photography style, hyper-realistic, 8k.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-bg.png"
+  },
+  {
+    "id": "service-lead-gen",
+    "prompt": "Macro photography of an intricate blueprint layered with illuminated fiber optic cables pulsing with teal light. Representing data-driven lead generation. High contrast, dark background, premium industrial aesthetic.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-lead-gen.png"
+  },
+  {
+    "id": "service-appointment-setting",
+    "prompt": "A sharp, modern boardroom table in a dimly lit glass office overlooking an industrial skyline. A single illuminated tablet on the table displaying a sophisticated calendar interface with a highlighted meeting. Architectural lighting, premium commercial feel.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-appointment-setting.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Abstract representation of targeted account-based marketing: a glowing 3D network node map with a single central hub illuminated in vibrant teal. Dark navy background, depth of field, corporate precision concept.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "Professional silhouette of an executive speaking confidently on a headset in a modern, dark-themed control room. Blue and teal ambient lighting, glass reflections, high-end corporate execution.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "service-market-research",
+    "prompt": "Close-up of a high-resolution digital display showing complex market intelligence graphs and geographic heatmaps in teal and blue tones. Focus on the data visualization. Analytical, precise, high-tech.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-market-research.png"
+  },
+  {
+    "id": "service-digital-visibility",
+    "prompt": "A glowing digital network sphere floating above a metallic surface in a dark room. Lines of code and data streams wrapping around it. Cinematic lighting, conveying authority and digital presence.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "services",
+    "path": "public/images/service-digital-visibility.png"
+  },
+  {
+    "id": "industry-manufacturing",
+    "prompt": "State-of-the-art automated manufacturing assembly line bathed in cool blue and teal LED lighting. Robotic arms working with extreme precision. Dark, cinematic, clean industrial facility.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-manufacturing.png"
+  },
+  {
+    "id": "industry-industrial-machinery",
+    "prompt": "Close-up of massive, pristine industrial machinery gears and hydraulic systems. Metallic textures reflecting subtle teal rim light. Engineering excellence, heavy industry.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-industrial-machinery.png"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "Architectural blueprints overlaid with glowing 3D CAD models of mechanical components. Dark background, precise lines, technical engineering environment.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-engineering.png"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "High-tech PLC control panel with glowing green and teal indicator lights. A hand pointing at a touchscreen interface. Dark industrial setting, smart factory concept.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-automation.png"
+  },
+  {
+    "id": "industry-pumps-valves",
+    "prompt": "Complex network of industrial pipes, massive valves, and pressure gauges in a modern processing plant. Dramatic lighting highlighting the metallic curves and precision engineering.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-pumps-valves.png"
+  },
+  {
+    "id": "industry-electrical",
+    "prompt": "Rows of massive electrical transformers and switchgears in a high-voltage substation. Evening shot with dark dramatic sky and subtle artificial lighting. Energy infrastructure.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-electrical.png"
+  },
+  {
+    "id": "industry-precision",
+    "prompt": "Macro shot of a high-speed CNC machine cutting metal with extreme precision. Sparks flying, cutting fluid, dramatic dark background. Advanced machining.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-precision.png"
+  },
+  {
+    "id": "industry-packaging",
+    "prompt": "Sleek automated packaging machinery on a clean factory floor. Conveyor belts moving with precision. Cool blue industrial lighting.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-packaging.png"
+  },
+  {
+    "id": "industry-industrial-services",
+    "prompt": "A team of engineers in high-vis gear and hardhats examining a digital tablet in front of a massive industrial structure. Dark, moody lighting, professional service focus.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-industrial-services.png"
+  },
+  {
+    "id": "industry-energy",
+    "prompt": "Silhouette of massive wind turbines and solar panels against a deep twilight sky. High-tech renewable energy concept. Dramatic and imposing.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-energy.png"
+  },
+  {
+    "id": "industry-b2b-tech",
+    "prompt": "Abstract server room with endless rows of glowing data racks in blue and teal. High-tech SaaS and enterprise software concept. Depth of field.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-b2b-tech.png"
+  },
+  {
+    "id": "industry-professional-services",
+    "prompt": "A sharp, corporate boardroom setting at night. Leather chairs, dark wood table, glowing digital displays in the background. Premium advisory and consulting atmosphere.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "industries",
+    "path": "public/images/industry-professional-services.png"
+  },
+  {
+    "id": "case-study-manufacturer",
+    "prompt": "Wide shot of a massive, spotlessly clean heavy manufacturing plant floor. Dramatic rim lighting highlighting industrial scale and ambition.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "case-studies",
+    "path": "public/images/case-study-manufacturer.png"
+  },
+  {
+    "id": "case-study-software",
+    "prompt": "High-end corporate office overlooking a city at night. Glowing digital dashboard on a screen. Focus on enterprise software growth.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "case-studies",
+    "path": "public/images/case-study-software.png"
+  },
+  {
+    "id": "case-study-engineering",
+    "prompt": "Detailed architectural model and technical blueprints on a dark table under a spotlight. Precision engineering project.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "case-studies",
+    "path": "public/images/case-study-engineering.png"
+  },
+  {
+    "id": "insight-lead-gen-guide",
+    "prompt": "A minimalist, abstract representation of a sales funnel made of glowing neon glass structures. Dark background, elegant layout.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-lead-gen-guide.png"
+  },
+  {
+    "id": "insight-abm-industrial",
+    "prompt": "Targeting crosshairs overlaid on a glowing network map of corporate buildings. Focus on precision and B2B strategy.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-abm-industrial.png"
+  },
+  {
+    "id": "insight-appointment-setting",
+    "prompt": "Close up of a premium mechanical watch face ticking alongside a sleek digital calendar interface. Focus on timing and qualification.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-appointment-setting.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "A cinematic composition featuring a glowing teal line chart trending upwards over a dark navy, high-tech industrial background. The words 'B2B Pipeline Engineered' subtly integrated into the design. Premium corporate feel.",
+    "aspect": "1.9:1",
+    "width": 1200,
+    "height": 630,
+    "section": "meta",
+    "path": "public/images/og-image.png"
+  }
+]

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "MOTSB2B Website"
+description = "A complete, premium, dark-themed B2B commercial acquisition website for MOTSB2B — India's search-first B2B lead generation company. Multi-page site with full services, industries, insights/blog, case studies, and lead capture wired to a real backend endpoint. Built for high-intent B2B search traffic and pipeline conversion."
+version = "1.0.0"
+id = "artifacts/motsb2b"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19388
+
+[services.development]
+run = "pnpm --filter @workspace/motsb2b run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/motsb2b", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/motsb2b/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19388"
+BASE_PATH = "/"
