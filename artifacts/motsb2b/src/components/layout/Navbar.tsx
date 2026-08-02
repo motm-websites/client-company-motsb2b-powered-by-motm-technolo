@@ -42,13 +42,15 @@ export function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2" data-testid="link-logo">
-            <span className="font-display font-bold text-xl tracking-tight text-white">
-              MOTSB2B
-            </span>
-            <span className="hidden sm:inline-block text-xs font-mono text-primary px-2 py-0.5 rounded bg-primary/10 border border-primary/20">
-              COMMERCIAL
-            </span>
+          <Link href="/" className="flex items-center" data-testid="link-logo">
+            <div className="h-10 flex items-center">
+              <img
+                src="/logo.png"
+                alt="MOTSB2B"
+                className="h-full w-auto object-contain"
+                style={{ maxWidth: "200px" }}
+              />
+            </div>
           </Link>
 
           {/* Desktop Nav */}

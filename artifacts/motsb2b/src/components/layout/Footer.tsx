@@ -7,9 +7,14 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
             <Link href="/" className="inline-block mb-4">
-              <span className="font-display font-bold text-2xl tracking-tight text-white">
-                MOTSB2B
-              </span>
+              <div className="h-9 flex items-center">
+                <img
+                  src="/logo.png"
+                  alt="MOTSB2B"
+                  className="h-full w-auto object-contain"
+                  style={{ maxWidth: "180px" }}
+                />
+              </div>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
               B2B Lead Generation, ABM, Appointment Setting and Sales Outsourcing for Indian Companies.
